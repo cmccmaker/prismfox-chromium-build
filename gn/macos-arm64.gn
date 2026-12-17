@@ -1,0 +1,12 @@
+# macOS arm64 (Apple Silicon) target overrides for PrismFox Chromium Engine (BSD-3-Clause)
+import("//prismfox_gn/prismfox-common.gn")
+
+target_os = "mac"
+target_cpu = "arm64"
+is_clang = true
+use_lld = true
+chrome_pgo_phase = 0
+use_thin_lto = false
+enable_dsyms = false
+enable_stripping = true
+mac_views_browser = true

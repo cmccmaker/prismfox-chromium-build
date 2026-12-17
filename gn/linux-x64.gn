@@ -1,0 +1,16 @@
+# Linux x64 target overrides for PrismFox Chromium Engine (BSD-3-Clause)
+import("//prismfox_gn/prismfox-common.gn")
+
+target_os = "linux"
+target_cpu = "x64"
+is_clang = true
+use_lld = true
+use_sysroot = true
+use_custom_libcxx = true
+chrome_pgo_phase = 0
+use_thin_lto = false
+enable_linux_installer = false
+use_pulseaudio = true
+use_alsa = true
+use_gio = false
+use_kerberos = false

@@ -1,0 +1,11 @@
+# Windows x64 target overrides for PrismFox Chromium Engine (BSD-3-Clause)
+import("//prismfox_gn/prismfox-common.gn")
+
+target_os = "win"
+target_cpu = "x64"
+is_clang = true
+use_lld = true
+enable_stripping = true
+chrome_pgo_phase = 0
+use_thin_lto = false
+enable_resource_allowlist_generation = false
