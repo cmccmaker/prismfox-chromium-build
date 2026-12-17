@@ -1,0 +1,44 @@
+# PrismFox Chromium Engine — Common Commercial-Compliant GN Arguments
+# License basis: Chromium BSD-3-Clause (Zero GPL, Zero Proprietary Codecs, Zero Widevine DRM)
+
+# Release optimization with minimal symbol bloat (CI-safe RAM/disk)
+is_debug = false
+is_official_build = false
+is_component_build = false
+symbol_level = 0
+blink_symbol_level = 0
+v8_symbol_level = 0
+enable_nacl = false
+
+# STRICT COMMERCIAL COMPLIANCE: Zero Google branding & Zero proprietary media patents
+is_chrome_branded = false
+use_official_google_api_keys = false
+proprietary_codecs = false
+ffmpeg_branding = "Chromium"
+
+# STRICT ZERO DRM / ZERO TELEMETRY / ZERO CLOUD SERVICES
+enable_widevine = false
+bundle_widevine_cdm = false
+enable_cdm_host_verification = false
+enable_reporting = false
+enable_remoting = false
+# Chromium 160 desktop targets require safe_browsing_mode = 1 at compile time;
+# disable non-free UnRAR and lock Safe Browsing off at runtime via distribution/policies.json + no Google API keys.
+safe_browsing_mode = 1
+safe_browsing_use_unrar = false
+enable_google_now = false
+enable_mdns = false
+enable_service_discovery = false
+enable_hangout_services_extension = false
+enable_reading_list = false
+enable_rlz = false
+
+# Lean feature set suited for anti-detect automation & multi-profile desktop usage
+enable_vr = false
+enable_arcore = false
+enable_cardboard = false
+enable_openxr = false
+enable_pdf = true
+enable_print_preview = true
+use_unofficial_version_number = false
+treat_warnings_as_errors = false
